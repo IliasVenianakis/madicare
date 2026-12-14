@@ -1,11 +1,3 @@
-
-
-https://github.com/user-attachments/assets/5993be05-af8a-4f2c-871c-61ecbdfe3d1c
-
-
-
-https://github.com/user-attachments/assets/60a381b3-c9c6-4d59-a884-1dca388aba16
-
 # Medicare
 
 ## Environment & Build Requirements
