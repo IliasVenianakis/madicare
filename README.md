@@ -49,7 +49,7 @@ This comprehensive diagram visually maps the entire user journey, covering initi
 * **Green arrows:** Local database operations
 * **Red arrows:** Operations involving either or both
 
-<img width="1430" height="983" alt="ufd" src="https://github.com/user-attachments/assets/941707f4-8fd7-44be-8c51-23d19fdd2df8" />
+<img width="1430" height="983" alt="image" src="https://github.com/user-attachments/assets/821aad15-41b9-4e54-841b-34916d8280ee" />
 
 ---
 
