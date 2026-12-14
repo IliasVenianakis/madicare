@@ -1,3 +1,11 @@
+
+
+https://github.com/user-attachments/assets/5993be05-af8a-4f2c-871c-61ecbdfe3d1c
+
+
+
+https://github.com/user-attachments/assets/60a381b3-c9c6-4d59-a884-1dca388aba16
+
 # Medicare
 
 ## Environment & Build Requirements
@@ -65,7 +73,8 @@ This demonstration focuses on the complex workflow for setting up a new medicati
 * **Flexible Scheduling:** Configuration of the notification schema, including specific days of the week, recurrent frequency (e.g., every X days or 3 times a week), and precise hours for intake.
 * **Ancillary Details:** Setting up advanced information such as comments, refill reminders, intake context (e.g., after food), and the overall treatment duration.
 
-https://github.com/user-attachments/assets/e7f27032-d90d-484b-b936-8125fef03e38
+https://github.com/user-attachments/assets/5993be05-af8a-4f2c-871c-61ecbdfe3d1c
+
 
 ### 2. Doctor and Appointment Management
 
@@ -74,4 +83,4 @@ This video illustrates the functionality for managing healthcare providers and s
 * **Doctor Profile:** Creation of a new doctor profile, capturing information such as name, profession, and location.
 * **Appointment Notification:** The process of setting and scheduling a notification for a medical appointment.
 
-https://github.com/user-attachments/assets/9b284788-fb02-4182-b971-5217c3713b67
+https://github.com/user-attachments/assets/60a381b3-c9c6-4d59-a884-1dca388aba16
